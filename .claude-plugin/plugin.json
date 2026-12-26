@@ -1,0 +1,9 @@
+{
+  "name": "char-count-plugin",
+  "version": "0.1.0",
+  "description": "글자 수 제한에 맞춰 글을 줄여주는 스킬, 글자 수를 세는 MCP 서버, 작업 완료/알림 시 데스크톱 알림을 띄우는 훅을 묶은 플러그인",
+  "author": {
+    "name": "emilymjko"
+  },
+  "keywords": ["글자수", "char-count", "mcp", "skill"]
+}
